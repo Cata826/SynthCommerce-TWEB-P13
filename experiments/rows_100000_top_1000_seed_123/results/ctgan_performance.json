@@ -1,0 +1,11 @@
+{
+    "model": "ctgan",
+    "training_rows": 80128,
+    "synthetic_rows": 80128,
+    "epochs": 300,
+    "batch_size": 500,
+    "seed": 123,
+    "device": "cuda",
+    "training_seconds": 2418.1392,
+    "generation_seconds": 4.9044
+}

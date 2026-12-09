@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "privacy_queries": 2000,
+  "privacy_reference": 5000,
+  "experiments": [
+    {
+      "epochs": 30,
+      "processed": "archives\\development_100_epochs\\processed",
+      "full_ranges": [
+        2699.0,
+        174.94
+      ],
+      "robust_ranges": [
+        29.0,
+        9.53
+      ],
+      "train_rows": 16158,
+      "test_rows": 3790
+    },
+    {
+      "epochs": 100,
+      "processed": "archives\\development_100_epochs\\processed",
+      "full_ranges": [
+        2699.0,
+        174.94
+      ],
+      "robust_ranges": [
+        29.0,
+        9.53
+      ],
+      "train_rows": 16158,
+      "test_rows": 3790
+    },
+    {
+      "epochs": 300,
+      "processed": "archives\\development_300_epochs\\processed",
+      "full_ranges": [
+        2699.0,
+        174.94
+      ],
+      "robust_ranges": [
+        29.0,
+        9.53
+      ],
+      "train_rows": 16158,
+      "test_rows": 3790
+    }
+  ],
+  "classification_features": [
+    "StockCode",
+    "Country",
+    "Month",
+    "DayOfWeek",
+    "Hour"
+  ],
+  "regression_features": [
+    "StockCode",
+    "Country",
+    "Month",
+    "DayOfWeek",
+    "Hour",
+    "Quantity"
+  ],
+  "privacy_numeric_scaling": [
+    "minmax",
+    "q05_q95"
+  ],
+  "note": "Exploratory evaluation on existing development test data; not independent final validation."
+}

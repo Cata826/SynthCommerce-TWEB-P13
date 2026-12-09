@@ -1,0 +1,4 @@
+model,training_rows_mean,training_rows_std,synthetic_rows_mean,synthetic_rows_std,epochs_mean,epochs_std,batch_size_mean,batch_size_std,training_seconds_mean,training_seconds_std,generation_seconds_mean,generation_seconds_std
+baseline,80128.0,0.0,80128.0,0.0,0.0,0.0,500.0,0.0,0.0,0.0,0.011766666666666667,0.003619852667351717
+ctgan,80128.0,0.0,80128.0,0.0,300.0,0.0,500.0,0.0,2737.594466666667,756.6679540527758,4.028466666666667,1.5784340478250378
+tvae,80128.0,0.0,80128.0,0.0,300.0,0.0,500.0,0.0,901.5720333333333,409.1026863723133,2.121766666666667,1.399853722120041
