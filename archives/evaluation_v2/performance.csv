@@ -1,0 +1,10 @@
+experiment_epochs,model,training_rows,synthetic_rows,epochs,batch_size,seed,device,training_seconds,generation_seconds
+30,baseline,16158,16158,0,500,42,cpu,0.0,0.0037
+30,ctgan,16158,16158,30,500,42,cuda,31.6318,0.2709
+30,tvae,16158,16158,30,500,42,cuda,17.9072,0.125
+100,baseline,16158,16158,0,500,42,cpu,0.0,0.0075
+100,ctgan,16158,16158,100,500,42,cuda,96.66,0.1814
+100,tvae,16158,16158,100,500,42,cuda,34.1223,0.1404
+300,baseline,16158,16158,0,500,42,cpu,0.0,0.0043
+300,ctgan,16158,16158,300,500,42,cuda,562.4626,0.4451
+300,tvae,16158,16158,300,500,42,cuda,302.6858,0.2908

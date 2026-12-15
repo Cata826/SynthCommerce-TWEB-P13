@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "value_threshold": 17.700000000000003,
+  "privacy_query_limit": 2000,
+  "privacy_reference_limit": 5000,
+  "numeric_ranges": {
+    "Quantity": 2699.0,
+    "Price": 174.94
+  },
+  "exact_match_price_decimals": 2,
+  "fidelity_reference": "real_train",
+  "utility_test": "real_test"
+}

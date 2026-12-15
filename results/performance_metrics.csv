@@ -1,0 +1,4 @@
+model,training_rows,synthetic_rows,epochs,batch_size,seed,device,training_seconds,generation_seconds
+baseline,16158,16158,0,500,42,cpu,0.0,0.0043
+ctgan,16158,16158,300,500,42,cuda,562.4626,0.4451
+tvae,16158,16158,300,500,42,cuda,302.6858,0.2908

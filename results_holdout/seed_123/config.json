@@ -1,0 +1,22 @@
+{
+  "seed": 123,
+  "evaluation_seed": 42,
+  "epochs": 300,
+  "batch_size": 500,
+  "train_rows": 80128,
+  "holdout_rows": 193903,
+  "threshold": 17.700000000000003,
+  "processed_hashes": {
+    "real_train.csv": "6bb80887f47f721de973147ff55400dbb566515e26de8d3188c06fb36a79527c",
+    "real_test.csv": "25600096783d64234047bb5f1d8aa0bafcaa0c772a76747f466fb54516f7f483",
+    "real_holdout.csv": "32b212ef4d161ab14fd37f051e7330ed0320ed2318abfe5c67fd109f62a0d0eb",
+    "train_invoices.csv": "fe873b7870e8b0e9d3e9aedc785fd3d7b9b61ca3c70f7cd2e638a8c35ec209c8",
+    "test_invoices.csv": "7efe01670fb2b3d9f4c0c58124c07cb2937bd420fdd94e9a2d1bcbbe92acc216",
+    "holdout_invoices.csv": "cd33cb5a6bc262ea28d5e78d2b744408b1bdcdca6a0e95dc50d252075f4a4497",
+    "excluded_development_invoices.csv": "cd06aa1cb76918a7df1c4830a488585bb2130d45d9174d48b7933495ad29a3ad",
+    "top_products.csv": "3c8bf670b80a36e5c5fadfeee336de20d65ace2acc43ba2e790c383292a8ee99"
+  },
+  "test_role": "final holdout",
+  "privacy_queries": 2000,
+  "privacy_reference_rows": 5000
+}

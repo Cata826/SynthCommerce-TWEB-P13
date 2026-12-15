@@ -1,0 +1,70 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Original real datasets
+/data/raw/
+/data/processed/
+/data/synthetic/
+
+# Legacy trained models
+/models/
+
+# Archived development artifacts
+/archives/**/models/
+/archives/**/processed/
+/archives/**/synthetic/
+/archives/source_v1/
+
+# Real datasets and invoice identifiers
+/experiments/**/processed/real_*.csv
+/experiments/**/processed/*invoices.csv
+
+# Interrupted experiments
+/experiments/**/results_v2_interrupted_*/
+
+# Dashboard backup
+/dashboard/app_v1.py
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Generated datasets and trained models - local artifacts
+/experiments/**/synthetic/
+*.pkl
+
+# Local test reports
+/docs/test_report.xml

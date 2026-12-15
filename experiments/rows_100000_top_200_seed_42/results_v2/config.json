@@ -1,0 +1,21 @@
+{
+  "experiment": "rows_100000_top_200_seed_42",
+  "epochs": 300,
+  "generator_seed": 42,
+  "batch_size": 500,
+  "evaluation_seed": 42,
+  "train_rows": 80128,
+  "validation_rows": 19863,
+  "threshold": 17.700000000000003,
+  "full_ranges": [
+    4299.0,
+    408.35999999999996
+  ],
+  "robust_ranges": [
+    31.0,
+    9.53
+  ],
+  "privacy_queries": 2000,
+  "privacy_reference_rows": 5000,
+  "test_role": "configuration validation only; final holdout not read"
+}

@@ -1,0 +1,11 @@
+{
+    "model": "tvae",
+    "training_rows": 80128,
+    "synthetic_rows": 80128,
+    "epochs": 300,
+    "batch_size": 500,
+    "seed": 42,
+    "device": "cuda",
+    "training_seconds": 488.2468,
+    "generation_seconds": 1.2525
+}
