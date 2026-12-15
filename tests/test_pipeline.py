@@ -278,3 +278,4 @@ def test_aggregated_results(directory, table):
         rtol=1e-8,
         atol=1e-10,
     )
+

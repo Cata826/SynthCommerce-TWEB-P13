@@ -206,3 +206,4 @@ else:
         if frames: bar(pd.concat(frames,ignore_index=True),metric,f'{metric.upper()} by evaluation split',color='split')
     with st.expander('Holdout configuration • selected seed'): st.json(config(HOLDOUT/f'seed_{seed}'/'config.json'))
     st.caption('Independent final evaluation; configuration was selected using validation data only.')
+

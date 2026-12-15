@@ -95,3 +95,4 @@ def main():
     else: run(a.seed,hashes)
 
 if __name__=='__main__': main()
+
